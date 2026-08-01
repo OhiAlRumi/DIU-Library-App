@@ -1,0 +1,23 @@
+{
+  "name": "diu-library",
+  "version": "1.0.0",
+  "description": "DIU Library Android App — Daffodil International University",
+  "scripts": {
+    "sync":  "npx cap sync",
+    "build": "npx cap sync android",
+    "open":  "npx cap open android"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@capacitor/android":             "^8.3.3",
+    "@capacitor/app":                 "^8.1.0",
+    "@capacitor/cli":                 "^8.3.3",
+    "@capacitor/core":                "^8.3.3",
+    "@capacitor/haptics":             "^8.0.2",
+    "@capacitor/network":             "^8.0.1",
+    "@capacitor/status-bar":          "^8.0.2",
+    "@capacitor-firebase/messaging":  "^8.3.0"
+  }
+}

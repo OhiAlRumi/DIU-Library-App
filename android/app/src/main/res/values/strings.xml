@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">DIU Library</string>
+    <string name="title_activity_main">DIU Library</string>
+    <string name="package_name">bd.edu.diu.library</string>
+    <string name="custom_url_scheme">bd.edu.diu.library</string>
+</resources>

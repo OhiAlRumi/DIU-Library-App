@@ -1,0 +1,9 @@
+{
+  "extends": ["web-recommended"],
+  "hints": {
+    "no-inline-styles": "off",
+    "compat-api/css": ["warning", {
+      "ignore": ["-webkit-overflow-scrolling", "scrollbar-width"]
+    }]
+  }
+}

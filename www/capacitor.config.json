@@ -1,0 +1,15 @@
+{
+  "appId": "bd.edu.diu.library",
+  "appName": "DIU Library",
+  "webDir": "www",
+  "plugins": {
+    "CapacitorHttp": {
+      "enabled": true
+    },
+    "PushNotifications": {
+      "presentationOptions": ["badge", "sound", "alert"]
+    },
+    "Haptics": {},
+    "Network": {}
+  }
+}
